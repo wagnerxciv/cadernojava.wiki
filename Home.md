@@ -18,4 +18,4 @@ https://github.com/wagnerxciv/cadernojava/blob/main/Sua%20Idade.kt
 https://github.com/wagnerxciv/cadernojava/blob/main/Classes%20e%20objeto.kt
 
 # 7 - Aulas Java
-https://github.com/otaviomd12/CadernoJava/blob/main/Classe%20e%20Objeto.java
+https://github.com/wagnerxciv/cadernojava/blob/main/Classe%20e%20Objeto.java
