@@ -3,7 +3,7 @@
  public class Ola { public static void main(String[] args) { System.out.println("Olá Mundo"); } }
 
 # 2 - Variáveis ​​java
-https://github.com/otaviomd12/CadernoJava
+https://github.com/wagnerxciv/cadernojava
 
 # 3 - Olá mundo Kotlin e Variáveis
 https://github.com/otaviomd12/CadernoJava/blob/main/main.kt
