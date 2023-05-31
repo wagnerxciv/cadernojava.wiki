@@ -6,7 +6,7 @@
 https://github.com/wagnerxciv/cadernojava
 
 # 3 - Olá mundo Kotlin e Variáveis
-https://github.com/otaviomd12/CadernoJava/blob/main/main.kt
+https://github.com/wagnerxciv/cadernojava/blob/main/main.kt
 
 # 4 - Operadores Matemáticos Kotlin
 https://github.com/otaviomd12/CadernoJava/blob/main/Operadores%20Matematicos.kt
