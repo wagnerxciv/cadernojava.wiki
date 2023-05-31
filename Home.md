@@ -9,7 +9,7 @@ https://github.com/wagnerxciv/cadernojava
 https://github.com/wagnerxciv/cadernojava/blob/main/main.kt
 
 # 4 - Operadores Matemáticos Kotlin
-https://github.com/otaviomd12/CadernoJava/blob/main/Operadores%20Matematicos.kt
+https://github.com/wagnerxciv/cadernojava/blob/main/opmatematicos.kt
 
 # 5 - Condição If e Else
 https://github.com/otaviomd12/CadernoJava/blob/main/Sua%20Idade.kt
