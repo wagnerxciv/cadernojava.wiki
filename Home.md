@@ -12,7 +12,7 @@ https://github.com/wagnerxciv/cadernojava/blob/main/main.kt
 https://github.com/wagnerxciv/cadernojava/blob/main/opmatematicos.kt
 
 # 5 - Condição If e Else
-https://github.com/otaviomd12/CadernoJava/blob/main/Sua%20Idade.kt
+https://github.com/wagnerxciv/cadernojava/blob/main/Sua%20Idade.kt
 
 # 6 - Aulas Kotlin
 https://github.com/otaviomd12/CadernoJava/blob/main/Classes%20e%20objeto.kt
