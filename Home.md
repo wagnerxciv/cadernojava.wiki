@@ -15,7 +15,7 @@ https://github.com/wagnerxciv/cadernojava/blob/main/opmatematicos.kt
 https://github.com/wagnerxciv/cadernojava/blob/main/Sua%20Idade.kt
 
 # 6 - Aulas Kotlin
-https://github.com/otaviomd12/CadernoJava/blob/main/Classes%20e%20objeto.kt
+https://github.com/wagnerxciv/cadernojava/blob/main/Classes%20e%20objeto.kt
 
 # 7 - Aulas Java
 https://github.com/otaviomd12/CadernoJava/blob/main/Classe%20e%20Objeto.java
