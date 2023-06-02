@@ -19,3 +19,6 @@ https://github.com/wagnerxciv/cadernojava/blob/main/Classes%20e%20objeto.kt
 
 # 7 - Aulas Java
 https://github.com/wagnerxciv/cadernojava/blob/main/Classe%20e%20Objeto.java
+
+# 8 - aulas java
+https://github.com/wagnerxciv/cadernojava/blob/main/m%C3%A9todos.java
