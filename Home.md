@@ -42,3 +42,4 @@ https://github.com/wagnerxciv/cadernojava/blob/main/m%C3%A9todos.java
 # * Ativ 13: https://github.com/wagnerxciv/cadernojava/blob/main/Classes%20K2.kt
 # * Ativ 14: https://github.com/wagnerxciv/cadernojava/blob/main/inputK.kt
 # * Ativ 15: https://github.com/wagnerxciv/cadernojava/blob/main/Educa%C3%A7%C3%A3oK.kt
+# * Ativ 17: https://docs.google.com/document/d/1-nvJycfYLQfxVgK9-vqw-qFoIgLtgvHEnZDQodylS6Y/edit?usp=sharing
